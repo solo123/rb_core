@@ -1,0 +1,3 @@
+30 4 * * * /usr/bin/mongodump -h s140 -u admin -p 8022523 --authenticationDatabase=admin -d szpl_v2 --gzip -o /js/data/szpl_v2_`date +\%u` >/dev/null 2>&1 &
+35 4 * * * /usr/bin/mongodump -h s140 -u admin -p 8022523 --authenticationDatabase=admin -d szpl_v3 --gzip -o /js/data/szpl_v3_`date +\%u` >/dev/null 2>&1 &
+5 22 * * * /usr/bin/curl http://gateway.pooulcloud.cn/sys/t0_timeout?run_by_crontab=1 >/dev/null 2>&1

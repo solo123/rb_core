@@ -1,0 +1,20 @@
+comm: &comm
+  include_root_in_json: false
+  include_type_for_serialization: true
+  preload_models: false
+  raise_not_found_error: true
+  scope_overwrite_exception: true
+  duplicate_fields_exception: false
+  use_activesupport_time_zone: true
+  use_utc: false
+  log_level: :warn
+  belongs_to_required_by_default: false
+development:
+  clients:
+    default:
+      uri: 'mongodb://username:password@mongo:27017/dbname'
+      options:
+        auth_source: admin
+        connect: :direct
+  options:
+    <<: *comm

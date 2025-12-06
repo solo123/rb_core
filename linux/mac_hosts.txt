@@ -1,0 +1,8 @@
+120.77.180.208	szbs s139
+
+172.18.183.140 s140 szmg1
+172.18.183.141 s141 szmg2
+172.18.183.142 s142 szelk
+
+120.76.204.1 szpl rdev.pooulcloud.cn rmg.pooulcloud.cn h5.pooulcloud.cn
+

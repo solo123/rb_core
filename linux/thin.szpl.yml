@@ -1,0 +1,16 @@
+---
+chdir: "/js/websites/szpl"
+environment: development
+address: 127.0.0.1
+port: 8060
+timeout: 30
+log: log/thin.log
+pid: tmp/pids/thin.pid
+max_conns: 1024
+max_persistent_conns: 100
+require: []
+wait: 30
+threadpool_size: 20
+servers: 2
+daemonize: true
+tag: szpl_thin_server

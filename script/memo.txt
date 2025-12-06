@@ -1,0 +1,5 @@
+trnId
+insId
+
+BankCard:
+cmbc_bank: 'false'

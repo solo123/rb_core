@@ -1,0 +1,303 @@
+success:
+  code: 0
+  msg: '成功'
+login_required:
+  code: 10003
+  msg: '需要登陆'
+privs_required:
+  code: 10004
+  msg: '缺少权限，权限代码%{priv_code}'
+OpenSSL::PKey::RSAError:
+  code: 10005
+  msg: '证书校验错误'
+JSON::JWT::InvalidFormat:
+  code: 10006
+  msg: 'JWT格式错误'
+json_parse_err:
+  code: 10007
+  msg: 'Json格式错误'
+RuntimeError:
+  code: 10008
+  msg: '运行错误'
+alipay_bill_signature_err:
+  code: 10009
+  msg: '支付宝账单签名错误'
+TypeError:
+  code: 10010
+  msg: '类型错误'
+NoMethodError:
+  code: 10011
+  msg: '没有这个方法'
+Reqseq can't be blank:
+  code: 10012
+  msg: 'Reqseq请求不能为空'
+ArgumentError:
+  code: 10013
+  msg: '参数错误'
+Mongoid::Errors::ReadonlyAttribute:
+  code: 10014
+  msg: '属性只读，不允许修改'
+Net::ReadTimeout:
+  code: 10015
+  msg: '连接上游网络超时'
+REXML::ParseException:
+  code: 10017
+  msg: '读取XML错误'
+XASFSECINB02:
+  code: 10018
+  msg: ''
+verify_code_err:
+  code: 10019
+  msg: '验证码错误'
+Encoding::UndefinedConversionError:
+  code: 10020
+  msg: ''
+reqSeq_1 dup key:
+  code: 10021
+  msg: 'reqSeq重复'
+Net::OpenTimeout:
+  code: 10022
+  msg: '网络连接超时'
+EOFError:
+  code: 10023
+  msg: 'EOF错误'
+JSON::JWE::DecryptionFailed:
+  code: 10024
+  msg: '解密失败'
+BSON::InvalidKey:
+  code: 10025
+  msg: '无效的key'
+pooul_user_only!:
+  code: 10026
+  msg: '仅限普尔用户操作'
+merchant_id_1_nonce_str_1 dup key:
+  code: 10027
+  msg: '同一个商户下 nonce 不是唯一'
+Nonce str can't be blank:
+  code: 10028
+  msg: 'Nonce str不能为空'
+resp_sign_error:
+  code: 10029
+  msg: '签名错误'
+http_comm_error:
+  code: 10030
+  msg: 'HTTP错误'
+Mongoid::Errors::InvalidFind:
+  code: 10031
+  msg: 'Mongoid::错误::无效的查找'
+FAIL:
+  code: 10032
+  msg: '失败'
+Mongo::Error::OperationFailure:
+  code: 10033
+  msg: 'Mongoid::错误::操作失败'
+sign_1 dup key:
+  code: 10034
+  msg: ''
+Errno::EACCES:
+  code: 10035
+  msg: ''
+jwt_verify_err:
+  code: 10036
+  msg: 'JWT 校验失败'
+ecpfrond-15:
+  code: 10037
+  msg: ''
+LoadError:
+  code: 10038
+  msg: '加载错误'
+cmbc_config_absent:
+  code: 10101
+  msg: '分销易参数配置缺失'
+yq_config_absence:
+  code: 10102
+  msg: '银企直连配置信息缺失'
+cmbc_resp_err:
+  code: 10103
+  msg: '民生银行系统连接错误'
+cmbc_yq.virtual_num_1 dup key:
+  code: 10104
+  msg: '智能账簿虚拟账户不是唯一'
+modify_forbidden:
+  code: 10105
+  msg: '禁止修改'
+parent_id_err:
+  code: 10106
+  msg: '父级商户编号错误'
+parent_id_invalid:
+  code: 10107
+  msg: '父级商户校验失败'
+curr_not_platform:
+  code: 10108
+  msg: '当前商户非平台商户'
+invalid_parent_id:
+  code: 10109
+  msg: '父级商户校验失败'
+Platform merchant can't be blank:
+  code: 10110
+  msg: '平台商户不能为空'
+TenantMerchant_not_allowed:
+  code: 10111
+  msg: '不允许的入驻商户'
+wrong_merchant_type:
+  code: 10112
+  msg: '错误的商户类型'
+condition_not_met:
+  code: 10113
+  msg: '条件未达到'
+Mch trade can't be blank:
+  code: 10301
+  msg: '商户订单号不能为空'
+Amount must be an integer:
+  code: 10302
+  msg: '金额必须是整数'
+count_out_range:
+  code: 10303
+  msg: '单次下载超过最大数量限制，请缩小筛选范围'
+identify_err:
+  code: 10304
+  msg: '身份识别错误'
+merchant_id_1_mch_pre_id_1 dup key:
+  code: 10305
+  msg: '同一个merchant下mch_pre_id不是唯一'
+pre_order_cannot_pay:
+  code: 10306
+  msg: '预下单订单不能支付'
+Verify type is not included in the list:
+  code: 10307
+  msg: '验证类型未包含在列表中'
+Pay type is not included in the list:
+  code: 10308
+  msg: '付款类型不包含在列表中'
+merchant_id_1_mch_trade_id_1 dup key:
+  code: 10309
+  msg: '同一个商户下 mch_trade_id 不是唯一'
+Notify url is invalid:
+  code: 10310
+  msg: '通知网址无效'
+no_route_err:
+  code: 10311
+  msg: '找不到支付路由'
+order_not_exists:
+  code: 10312
+  msg: '订单不存在'
+Pay type is not included in the list:
+  code: 10313
+  msg: '支付类型未包含在列表中'
+mch_refund_id_1_merchant_id_1 dup key:
+  code: 10314
+  msg: '统一商户下mch_refund_id不是唯一'
+download_fail:
+  code: 10315
+  msg: '下载失败'
+bill_not_exits_yet:
+  code: 10316
+  msg: '账单不存在'
+Refund fee must be greater than 0:
+  code: 10317
+  msg: '退款金额必须大于0'
+platform_merchant_pay_not_allowed:
+  code: 10318
+  msg: '不允许平台商户发起支付'
+Refund fee must be an integer:
+  code: 10319
+  msg: '退款金额必须是整数'
+arrears_limited:
+  code: 10601
+  msg: '余额不够'
+only_internal_transfer_allowed:
+  code: 10602
+  msg: '只允许同一平台商户下内部转账'
+withdraw_fail:
+  code: 10603
+  msg: '提现失败'
+not_allow_withdraw:
+  code: 10604
+  msg: '不允许提现'
+transfer_to_self_disallowed:
+  code: 10605
+  msg: '禁止自己向自己转账'
+royalty_fee_err:
+  code: 10606
+  msg: '分账金额错误'
+username_1 dup key:
+  code: 10701
+  msg: '用户名已注册'
+mobile_1 dup key:
+  code: 10702
+  msg: '该手机号码已注册'
+without_unionid:
+  code: 10703
+  msg: '没有unionid'
+already_binded:
+  code: 10704
+  msg: '已绑定'
+old_pass_incorrect:
+  code: 10705
+  msg: '验证旧密码错误'
+login_name_or_pass_err:
+  code: 10706
+  msg: '用户名或密码错误，请重试或找回密码'
+login_status_err:
+  code: 10707
+  msg: '用户状态错误，请查收激活邮件或联系管理员'
+password_incorrect:
+  code: 10708
+  msg: '密码错误'
+destroy_failed:
+  code: 10709
+  msg: '销户失败'
+wechat_fail:
+  code: 10710
+  msg: '微信返回失败'
+role_required:
+  code: 10711
+  msg: '没有权限'
+already_identify:
+  code: 10712
+  msg: '已经认证'
+Mobile 手机号码非法!:
+  code: 10713
+  msg: '手机号码非法!'
+Email 邮箱格式不正确!:
+  code: 10714
+  msg: '邮箱格式不正确!'
+email_verify_fail:
+  code: 10715
+  msg: '邮箱校验失败'
+allow_user_empty:
+  code: 10716
+  msg: '允许用户为空'
+email_1 dup key:
+  code: 10717
+  msg: '该邮箱已注册'
+not_binded_merchant:
+  code: 10718
+  msg: '没有绑定商户'
+last_binding_prohibited:
+  code: 10719
+  msg: '最后一个绑定禁止解除'
+user_not_exist:
+  code: 10720
+  msg: '用户不存在'
+not_same_user:
+  code: 10721
+  msg: '不是同一个用户'
+role_empty:
+  code: 10722
+  msg: '角色ID为空'
+Curr merchant can't be blank:
+  code: 10723
+  msg: '当前商户不能为空'
+User can't be blank:
+  code: 10724
+  msg: '用户不能为空'
+merchant_id_or_current_merchant_no_found:
+  code: 10725
+  msg: '找不到商户或当前商户'
+no_current_merchant:
+  code: 10726
+  msg: '没有当前商户'
+user_disabled:
+  code: 10727
+  msg: '用户未启用'

@@ -1,0 +1,50 @@
+# Created by .ignore support plugin (hsz.mobi)
+# dotenv
+# TODO Comment out this rule if environment variables can be committed
+.env
+
+## Environment normalization:
+/.bundle
+/vendor/bundle
+
+# these should all be checked in to normalize the environment:
+# Gemfile.lock, .ruby-version, .ruby-gemset
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+/tmp/
+
+## Environment normalization:
+/.bundle/
+/lib/bundler/man/
+
+# User-specific stuff:
+/.idea/
+
+## File-based project format:
+*.iws
+
+## Plugin-specific files:
+
+# IntelliJ
+/out/
+
+# mpeltonen/sbt-idea plugin
+.idea_modules/
+
+# JIRA plugin
+atlassian-ide-plugin.xml
+
+/config/app_conf.yml
+/config/mongoid.yml
+/config/my_env.rb
+/linux/rainbows.prod.conf.rb
+/log
+
+.DS_Store
+
+

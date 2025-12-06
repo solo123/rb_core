@@ -1,0 +1,53 @@
+# 普通job
+* * * * * /usr/bin/curl https://api.staging.pooul.com/sys/job_process?run_by_crontab=1
+
+# pay_order notify_job等
+* * * * * /usr/bin/curl https://api.staging.pooul.com/sys/query6?run_by_crontab=1
+
+# refund_order等
+* * * * * /usr/bin/curl https://api-dev.pooul.com/sys/refund_order_query6?run_by_crontab=1
+
+# 短信模板发送
+* * * * * /usr/bin/curl https://api.staging.pooul.com/sys/exec_sms_job
+
+# 提现
+* * * * * /usr/bin/curl https://api.staging.pooul.com/sys/query_withdraw?run_by_crontab=1
+
+# 预下单
+* * * * * /usr/bin/curl https://api.staging.pooul.com/sys/query_pre_orders?run_by_crontab=1
+
+# 异步导出
+* * * * * /bin/bash -l -c 'cd /js/websites/szpl-master && JASON_ENV="development" ruby exec_export_jobs.rb'
+
+# 自动取消账单
+01 00 * * * /usr/bin/curl https://api.staging.pooul.com/sys/cancel_credit_orders?run_by_crontab=1
+
+# 账单短信
+00 10,16 * * * /bin/bash -l -c 'cd /js/websites/szpl-master && JASON_ENV="development" ruby query_credit_orders.rb'
+
+# 账单利息
+01 00 * * * /usr/bin/curl https://api.staging.pooul.com/sys/penalty_credit_orders?run_by_crontab=1
+
+# 统一对账
+55 9 * * * /bin/bash -l -c 'cd /js/websites/szpl-master && JASON_ENV="development" ruby pull_bills.rb'
+
+# 大都云对账
+30 11 * * * /bin/bash -l -c 'cd /js/websites/szpl-master && JASON_ENV="development" ruby ddy_pull_bills.rb'
+
+# 云桌对账
+55 12 * * * /bin/bash -l -c 'cd /js/websites/szpl-master && JASON_ENV="development" ruby yz_pull_bills.rb'
+
+# 中投分账对账
+10 13 * * * /bin/bash -l -c 'cd /js/websites/szpl-master && JASON_ENV="development" ruby ztfz_pull_bills.rb'
+
+# 普尔上传流水至分销易
+05 14 * * * /bin/bash -l -c 'cd /js/websites/szpl-master && JASON_ENV="development" ruby pooul2ecp.rb'
+
+# 自动冗余分销易流水
+*/30 * * * * /bin/bash -l -c 'cd /js/websites/szpl-master && JASON_ENV="development" ruby auto_redund_ecp.rb'
+
+# 计算日志统计
+00 00 * * * /bin/bash -l -c 'cd /js/websites/szpl-master && JASON_ENV="development" ruby make_request_summary.rb'
+
+# 判断18点，中投分账是否完成对账
+00 18 * * * /usr/bin/curl http://api-dev.pooul.com/sys/check_ztfz_bills?run_by_crontab=1

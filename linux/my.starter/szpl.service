@@ -1,0 +1,17 @@
+[Unit]
+Description=Rainbows Server
+After=network.target
+
+[Service]
+SyslogIdentifier=core-api
+User=nginx
+PIDFile=/tmp/rainbows.pid
+WorkingDirectory=/js/websites/szpl
+PrivateTmp=false
+
+ExecStart=/js/websites/szpl/linux/my.starter/szpl_start
+ExecReload=/bin/kill -USR2 `/usr/bin/cat /tmp/rainbows.pid`
+ExecStop=/bin/kill -QUIT `/usr/bin/cat /tmp/rainbows.pid`
+
+[Install]
+WantedBy=multi-user.target

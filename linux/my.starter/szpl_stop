@@ -1,0 +1,4 @@
+#!/usr/bin/bash
+PATH=/root/.rbenv/shims:/root/.rbenv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/root/bin
+cd /js/websites/szpl
+kill -QUIT `cat /tmp/rainbows.pid`

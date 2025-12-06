@@ -1,0 +1,13 @@
+mkdir /js/websites/data/platform_merchant_certs
+mkdir /js/websites/data/ecp_bills
+mkdir /js/websites/data/pooul2ecp_bills
+mkdir /js/websites/data/tmp_csv
+mkdir /js/websites/data/zip_bill_downloads
+mkdir /js/websites/data/alipay_bills
+mkdir /js/websites/data/ccb_bills
+mkdir /js/websites/data/cmbc_bills
+mkdir /js/websites/data/tl_bills
+mkdir /js/websites/data/wechat_bills
+mkdir /js/websites/data/yz_bills
+mkdir /js/websites/data/zt_bills
+mkdir /js/websites/data/ztfz_bills

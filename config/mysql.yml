@@ -1,0 +1,9 @@
+host: localhost
+port: '3306'
+database: ct7
+username: js
+password: jsm
+adapter: mysql2
+encoding: utf8
+pool: 5
+timeout: 5000
